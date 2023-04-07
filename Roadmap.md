@@ -1,7 +1,4 @@
-# Roadmap
-
 This is my hopeful timeline of development. It depends, of course, on if I burn myself out.
-
 
 ### April 8th 2023 - alpha 0.1
 
