@@ -48,12 +48,31 @@ Let's take a look at the potion problem again:
 
 # RefIDs vs BaseIDs
 
+The system is based around BaseIDs and RefIDs, like Creation Kit. If you are already familiar with the way CK works, it's basically the same thing. If not, read on.  
+A **BaseID** is an ID corresponding to what *type* of object something is - say, a crab, or a hat item.  
+A **RefID** is an ID of a *specific entity*- say, an NPC named Old Pop Wiggleberry.  
+Another way to think about it is that a BaseID refers to *an* object, but a RefID refers to *the* object.  
+You can get an entity by the RefID via the `EntityManager` singleton, but you can't get a list of entities with a BaseID.
+
 # Ref Data
+
+Ref Data is a way to store the info of a kind of entity on disk - this corresponds to the `BaseID`.
 
 # Instances
 
+Instances are ways to store the default state of a specific entity on the disk - this corresponds to `RefID`.
+
 # World Objects
 
-# Covens
+If entities are divorced from the scene they are in, how am I supposed to manually place Items and NPCs in the world? So I have to edit every `Instance`'s position by hand?  
+Not at all! Skelerealms provides tools to help you place down and position several kinds of entities called, uncreatively, WorldObjects. See the Editor Tools article for more information.
+
+# Covens (Factions)
+
+Covens are Skelerealms' equivalent of Creation Kit's **Faction** system, and operate similarly. Essentially, they are groups of NPCs that behave similarly, and have similar opinions about certain things. This seems a bit abstract, but think of them like *teams* - for example Team Red doesn't like Team Blue, and all members of Team Red will fight Team Blue members on sight. Team Green doesn't like spiders, and will attack all spiders on sight. The player has done a lot of quests for Team Orange, and to all members of Team Orange will like the player.  
+See the Covens article for more information.
 
 # Quests
+
+Unlike Creation Kit, Skelerealms does not rely on the Quest system to operate and effectively store progress. While the framework was designed with use of the quest journal in mind, it is unnecessary, and you can forego it if you wish.  
+Quests are powered by one of my other plugins, [JournalGD](https://github.com/SlashScreen/journalgd-godot) - refer to that wiki on that repo for more information. To see how it's incorporated into Skelerelams, see `The Journal` article.
