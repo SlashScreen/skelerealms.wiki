@@ -10,7 +10,8 @@ An example of the effects of, say, a mace that gives frost damage could look lik
 }
 ```
 
-Whatever is hit with the mace can then process each effect independently. The enemy has armor, so the blunt damage is reduced, but the enemy comes from the desert, so frost damage is increased.
+Whatever is hit with the mace can then process each effect independently. The enemy has armor, so the blunt damage is reduced, but the enemy comes from the desert, so frost damage is increased.  
+This is a dictionary internally, so you can use whatever keys and values you want. Not sure what you would anything other than strings/ stringnames for, but that's up to you!  
 
 Any damage sources must create a DamageInfo object. This object contains the following info:
 - Who did the hitting.
