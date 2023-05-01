@@ -16,6 +16,6 @@ Any damage sources must create a DamageInfo object. This object contains the fol
 - Who did the hitting.
 - The effects of the hit, as described above.
 - Optionally, spell effects to be applied once damaged. This is an alternative way of delivering spell effects instead of the spell system. This is included for, say, enchanted weapons.
-- Optionally, any arbitrary info you wish to send along with. This is usually used for sending info about the weapon, but can be used for anything. For example, if ghosts can only be hit by silver weapons, and so you would send along whether the weapon is silver or not.
+- Optionally, any arbitrary info you wish to send along with. This is usually used for sending info about the weapon, but can be used for anything. For example, if ghosts can only be hit by silver weapons, you would send along whether the weapon is silver or not.
 
 Damage should be processed using an AI module for NPCs.
