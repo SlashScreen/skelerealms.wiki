@@ -76,3 +76,30 @@ See the Covens article for more information.
 
 Unlike Creation Kit, Skelerealms does not rely on the Quest system to operate and effectively store progress. While the framework was designed with use of the quest journal in mind, it is unnecessary, and you can forego it if you wish.  
 Quests are powered by one of my other plugins, [JournalGD](https://github.com/SlashScreen/journalgd-godot) - refer to that wiki on that repo for more information. To see how it's incorporated into Skelerelams, see `The Journal` article.
+
+# Project Scene Layout
+
+![SceneLayout](https://github.com/SlashScreen/skelerealms/assets/12375239/d186bbed-1d00-4b50-bba4-db67c963b80e)
+
+This is the layout of the scene that is used by Skelerealms. let's go over each part:
+
+## Navigation Master
+
+This is in charge of out-of-scene navigation. Its duties are:
+
+- Keep track of the points and connections that you set up with the navigation network tool.
+- Calculate a path between worlds from one point to another.
+
+It is comprised of nodes each corresponding to a World (see above). The nodes that are below the World nodes are arranged into a [K-D tree](https://en.wikipedia.org/wiki/K-d_tree) to allow for efficient nearest-point searches. 
+
+## Entity Manager
+
+This is the most important component of the Skelerealms Core system. It keeps track of all entities within the game, and handles tree pruning, loading entities, removing entities, etc.
+All of its children are Entities. Entities are comprised of Components. A specific component (PuppetSpawnerComponent) has a puppet that it controls, when necessary. The dotted line signifies that the puppet can be safely unparented from and reparented to the master, for anything that may need that functionality, like moving platforms.
+
+## Quest Engine
+
+This is from [JournalGD](https://github.com/SlashScreen/journalgd-godot). The quest engine:
+
+- Keeps track of quests done and in progress.
+- Updates quest 
