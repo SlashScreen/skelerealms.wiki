@@ -9,4 +9,25 @@ This wiki will be updates as the project goes on explaining core concepts, how t
 
 ### 1) Install
 
-### 2)
+### 2) Create root scene
+
+The root scene of the game should include:
+
+- EntityManager - Set up the player beneath this, with all the components and the puppet you want. In the future, it will be easier to create the player without manually creating it.
+- QuestEngine
+- WorldLoader - This is a class in the project. **Ensure it can be referred to via unique name (%)**.
+- Any HUD
+
+### 3) Setup folder structure
+
+Skelerelams requires the following:
+
+- entities (all your instances will go in here)
+- networks
+- worlds (all of your game rooms will go in here)
+
+And JournalGD requires:
+
+- quests
+
+### 4) Off you go!
