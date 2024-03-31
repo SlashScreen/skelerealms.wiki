@@ -9,6 +9,11 @@ If you need help with anything, feel free to open an issue or a discussion!
 
 ## Quick Start
 
+### Use the Template Repository
+Find it [here](https://github.com/SlashScreen/skelerealms-template)!
+
+## OR
+
 ### 1) Install
 
 ### 2) Create root scene
