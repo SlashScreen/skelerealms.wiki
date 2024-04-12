@@ -38,3 +38,5 @@ And JournalGD requires:
 - quests
 
 ### 4) Off you go!
+
+You can get more help from the [Discord](https://discord.gg/5QRH5akNzhF).
