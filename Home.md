@@ -1,5 +1,7 @@
 # Welcome to the Skelerealms wiki!
 
+# Please note: This wiki is for Alpha 0.5 and below. Please refer to the in-repo documentation for 0.6 onward, as most of this is obsolete.
+
 Skelerealms is an in-progress skeleton for an open world RPG, like Morrowind, Skyrim, or Fallout, for Godot 4.  
 It is designed to be extensible, so you can make it do anything you want. However, since it's so barebones, you need to apply a lot of the actual game yourself.  
 
